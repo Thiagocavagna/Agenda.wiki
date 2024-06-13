@@ -1,0 +1,3 @@
+O objetivo com esse sistema é desenvolver algo simples e modesto, que entrega com clareza as funções necessárias para ter uma agenda funcional. Diante de vários software disponíveis hoje, Os mesmos não tem algo bem "Direto ao ponto", sempre com muitos anúncios e bugs. Com base na agenda Do dispositivos Android, decidimos corrigir o maior erro encontrado, onde poderia ser salvo o mesmo numero com vários nomes diferentes. Esse projeto se destacara na facilidade e confiabilidade do cliente, pois será impossível salvar o mesmo numero para contatos diferentes. Tambem temos a opção de cadastrar um numero para diferentes funcionalidade dentro e um Contato, quais eles são, "Casa, Trabalho, Celular e outros".
+
+![Agenda](https://i.ibb.co/51YQsr7/agenda.png)
