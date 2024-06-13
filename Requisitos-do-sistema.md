@@ -94,4 +94,8 @@ O sistema deve ser escrito na linguagem de programação C#, utilizando a versã
 
 ### RNF02 - Ambiente de execução
 
-O sistema deve ser executado em Windows, a partir da versão 10, será necessário ter no mínimo 4gb de memoria RAM e espaço livre no disco. 
+O sistema deve ser executado em sistemas operacionais suportados, incluindo Windows (a partir da versão 7), Linux e macOS. Deve ser projetado para operar eficientemente em dispositivos com pelo menos 2GB de RAM e espaço em disco suficiente para instalação e armazenamento de dados.
+
+### RNF03 - Conectividade com a internet:
+
+O sistema requer acesso à internet para funcionamento adequado, pois é uma aplicação web hospedada em um servidor remoto. A conectividade à internet deve ser estável e com largura de banda adequada para garantir uma experiência de usuário satisfatória.
