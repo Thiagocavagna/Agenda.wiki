@@ -2,6 +2,7 @@
 # AddressBook
 | Campo                    | Tipo de Dado       | Nulo | Chave Primária | Chave Estrangeira | Descrição                                                             |
 |--------------------------|--------------------|------|----------------|-------------------|-----------------------------------------------------------------------|
+| Id          | GUID         | Não  | Sim (Exclusivo)| Não               | Identificador único do contato.               |
 | Contacts                 | List<Contact>      | Não  | Não            | Não               | Lista de contatos armazenados no livro de endereços.                   |
 | AddContact               | Método             | N/A  | N/A            | N/A               | Adiciona um novo contato à lista de contatos.                         |
 | RemoveContact            | Método             | N/A  | N/A            | N/A               | Remove um contato da lista de contatos pelo ID do contato.             |
